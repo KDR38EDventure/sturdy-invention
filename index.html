@@ -3268,6 +3268,8 @@ DEFAULT_MATERIALS.push(
   { k: '수업자료', t: '중학생 대상 앙트레프러너십', d: '중학생 눈높이의 기업가정신 수업 자료 (Canva 18쪽)', m: '', url: 'https://www.canva.com/design/DAHOL6yqqMo/view' },
   { k: '수업자료', t: '기업가정신 요소 밸런스 딜레마 게임 팀프로젝트 수업', d: '기업가정신 요소의 균형을 따져 보는 딜레마 게임 수업 (Canva 17쪽)', m: '', url: 'https://www.canva.com/design/DAHW1JHFhfI/view' },
   { k: '수업자료', t: '장안 비즈톤 기업가정신 교육(학생 대상)', d: '장안 비즈톤 참여 학생 대상 기업가정신 교육 슬라이드 (Canva 43쪽)', m: '', url: 'https://www.canva.com/design/DAHMPejlYMU/view' });
+/* 자료실 보강: 캔바 수업·강의 자료 모음 패들렛(맨 앞에 표시) */
+DEFAULT_MATERIALS.unshift({ k: '수업자료', t: '캔바 수업·강의 자료 모음', d: '진로·기업가정신 수업, 교과서 단원별, 비즈쿨 운영·캠프 강의, 외부 강의·교사 연수 4개 섹션의 캔바 보기 링크 모음. Padlet 로그인이 필요합니다 (Padlet)', m: '연간 수업 전반', url: 'https://padlet.com/colossalalarmstudies/padlet-s026hi5t2j2kiyl58e3i' });
 function init13() { if (!links._cl && !Object.keys(links.classes || {}).length) links.classes = JSON.parse(JSON.stringify(DEFAULT_CLASS_LINKS)); buildCases(); renderCases(); renderClsBar(); }
 /* ===== v11.4: 수업 시간용 제출 코드 (학생 제출은 코드 확인 후 저장, 서버에서도 한 번 더 검증) ===== */
 const K5 = { codeState: 'drk8.codeState' };
