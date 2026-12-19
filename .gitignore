@@ -1,0 +1,23 @@
+# DR K 헌장 v2.2 제로-리크 공통 .gitignore (2026-12-19)
+# 비밀값·환경변수
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+service-account*.json
+# 실데이터(명렬표·제출물·내보내기) 커밋 금지 — 비식별 mock_data(S01~S30)만 허용
+*.csv
+*.xlsx
+*.hwp
+*.hwpx
+roster*
+*명렬*
+export_*
+# 빌드·로그·OS
+node_modules/
+dist/
+*.log
+.DS_Store
+Thumbs.db
