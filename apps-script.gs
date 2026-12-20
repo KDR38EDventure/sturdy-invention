@@ -147,13 +147,20 @@ function checkName_(p) {
 /* ---- AI 코파일럿 프록시 ---- */
 function ai_(d) {
   var coach = d.role === "coach";
+  if (coach && !codeOk_(d.code)) return { ok: false, error: "code" };
   if (!coach && !keyOk_(d.key)) return { ok: false, error: "unauthorized" };
   var props = PropertiesService.getScriptProperties();
   var key = GEMINI_API_KEY || props.getProperty("GEMINI_API_KEY");
   if (!key) return { ok: false, error: "no_key" };
-  var day = "ai_" + new Date().toISOString().slice(0, 10), used = Number(props.getProperty(day)) || 0;
-  if (used >= AI_DAILY_LIMIT) return { ok: false, error: "limit" };
-  props.setProperty(day, String(used + 1));
+  var lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    var day = "ai_" + new Date().toISOString().slice(0, 10), used = Number(props.getProperty(day)) || 0;
+    if (used >= AI_DAILY_LIMIT) return { ok: false, error: "limit" };
+    props.setProperty(day, String(used + 1));
+  } finally {
+    lock.releaseLock();
+  }
   var sys = coach ? COACH_SYS : String(d.sys || "").slice(0, 3000);
   var prompt = String(d.prompt || "").slice(0, coach ? 2000 : 12000);
   var res = UrlFetchApp.fetch("https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(GEMINI_MODEL) + ":generateContent?key=" + encodeURIComponent(key), {
@@ -172,7 +179,7 @@ function doPost(e) {
   try { d = JSON.parse(e.postData.contents); } catch (err0) { return json_({ ok: false, error: "bad_request" }); }
   if (d.type === "ai") { try { return json_(ai_(d)); } catch (errA) { return json_({ ok: false, error: String(errA) }); } }
   var lock = LockService.getScriptLock();
-  lock.waitLock(10000);
+  lock.waitLock(25000);
   try {
     if (d.type === "teacher") {
       if (!keyOk_(d.key)) return json_({ ok: false, error: "unauthorized" });
