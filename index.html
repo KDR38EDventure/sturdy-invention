@@ -6,6 +6,7 @@
   <meta name="robots" content="noindex, nofollow" />
   <title>DR K's Ed-Venture &amp; E-Career Lab v12.0 | 이커리어 6단계 &amp; SEL 기반 연간 32차시 진로·기업가정신 &amp; 상담 통합 플랫폼</title>
   <meta name="description" content="이커리어(E-Career) 6단계와 사회정서학습(SEL)으로 설계한 연간 32차시 진로·기업가정신 수업, 실습 스튜디오, 성찰·상담 통합 플랫폼" />
+  <link rel="icon" type="image/png" href="brand/favicon.png" />
   <script id="baked">window.__BAKED_LINKS__ = {}; window.__BAKED_GAS_URL__ = ""; window.__BAKED_CLASSES__ = {}; window.__BAKED_LOCKED__ = true; window.__BAKED_CONTENT__ = {"hidden":["community","showcase"]};</script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
@@ -153,7 +154,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="h-14 flex items-center justify-between gap-3">
         <a href="#top" class="flex items-center gap-3 min-w-0">
-          <span class="flex-none w-9 h-9 rounded-xl bg-emerald-400 text-[#052E1B] grid place-items-center text-[11px] font-black tracking-tight">DR.K</span>
+          <span class="flex-none w-10 h-10 rounded-xl bg-white/10 border border-emerald-400/40 grid place-items-center overflow-hidden p-0.5"><img src="brand/emblem_icon.png" alt="DR K 엠블럼" class="w-full h-full object-contain" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'text-[11px] font-black text-emerald-300',textContent:'DR.K'}))" /></span>
           <span class="min-w-0">
             <span class="block text-sm font-extrabold tracking-tight truncate">DR K's Ed-Venture &amp; E-Career Lab <span class="ml-1 align-middle text-[10px] font-bold text-emerald-300 border border-emerald-400 rounded-full px-1.5 py-0.5">v12.0</span></span>
             <span class="hidden sm:block text-[11px] text-slate-300 truncate">이커리어 6단계 × SEL · 연간 32차시 진로·기업가정신 &amp; 상담 통합 플랫폼</span>
@@ -182,10 +183,13 @@
     </div>
   </header>
   <div id="studentBar" hidden class="bg-emerald-50 border-b border-emerald-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-      <p class="text-sm font-bold text-slate-900">학생 전용 화면입니다. 내가 쓴 기록은 선생님만 모아서 볼 수 있습니다.</p>
-      <div id="studentTabs" data-dyn class="mt-3 flex flex-wrap gap-2" role="tablist" aria-label="학생 화면 메뉴"></div>
-      <button type="button" id="wizBtn" onclick="wizToggle()" aria-pressed="false" class="mt-3 text-sm font-bold text-emerald-800 underline underline-offset-2">📱 단계별로 쓰기</button>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center gap-4">
+      <img src="brand/mascot_cheer.png" alt="DR K 응원 마스코트" loading="lazy" class="w-14 h-14 sm:w-16 sm:h-16 object-contain flex-none drop-shadow-sm" onerror="this.style.display='none'" />
+      <div class="min-w-0 flex-1">
+        <p class="text-sm font-bold text-slate-900">학생 전용 화면입니다. 내가 쓴 기록은 선생님만 모아서 볼 수 있습니다.</p>
+        <div id="studentTabs" data-dyn class="mt-3 flex flex-wrap gap-2" role="tablist" aria-label="학생 화면 메뉴"></div>
+        <button type="button" id="wizBtn" onclick="wizToggle()" aria-pressed="false" class="mt-3 text-sm font-bold text-emerald-800 underline underline-offset-2">📱 단계별로 쓰기</button>
+      </div>
     </div>
   </div>
   </div>
@@ -216,9 +220,12 @@
         <!-- 벤토: 6단계 요약 + 진도율 -->
         <div class="lg:col-span-5">
           <div class="glass p-5 sm:p-6">
-            <div class="flex items-center justify-between">
-              <span class="eyebrow text-emerald-300">E-Career 6-Stage Loop</span>
-              <span class="text-[11px] font-bold text-slate-300">단계를 누르면 맵으로 이동</span>
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <span class="eyebrow text-emerald-300">E-Career 6-Stage Loop</span>
+                <p class="mt-1 text-xs font-bold text-slate-300">DR K 사자 선생님과 함께 단계를 눌러 맵으로 이동하세요</p>
+              </div>
+              <img src="brand/mascot_teacher.png" alt="DR K 사자 선생님 마스코트" class="w-16 h-16 sm:w-20 sm:h-20 object-contain flex-none drop-shadow-md" onerror="this.style.display='none'" />
             </div>
             <div id="heroStages" data-dyn class="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
             <div class="mt-4 rounded-2xl bg-slate-900 border border-slate-700 p-4">
@@ -669,9 +676,14 @@
 
     <!-- ==================== 7. 자기주도 성찰 ==================== -->
     <section id="reflection" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-      <div class="eyebrow text-sky-700">Section 07 · Student Reflection</div>
-      <h2 class="mt-2 text-3xl font-black tracking-tight text-slate-900">학생 자기주도 성찰 &amp; 구글 스프레드시트 취합</h2>
-      <p class="mt-2 text-slate-600">제출한 성찰은 이 기기에 저장되고, 선생님이 연동을 설정한 경우 구글 스프레드시트로 함께 전송됩니다.</p>
+      <div class="flex items-center justify-between gap-4">
+        <div>
+          <div class="eyebrow text-sky-700">Section 07 · Student Reflection</div>
+          <h2 class="mt-2 text-3xl font-black tracking-tight text-slate-900">학생 자기주도 성찰 &amp; 구글 스프레드시트 취합</h2>
+          <p class="mt-2 text-slate-600">제출한 성찰은 이 기기에 저장되고, 선생님이 연동을 설정한 경우 구글 스프레드시트로 함께 전송됩니다.</p>
+        </div>
+        <img src="brand/mascot_coach.png" alt="DR K 발문 코치 마스코트" loading="lazy" class="hidden sm:block w-20 h-20 object-contain flex-none drop-shadow-sm" onerror="this.style.display='none'" />
+      </div>
       <div class="mt-8 grid lg:grid-cols-2 gap-6">
         <form class="card p-6" onsubmit="submitReflection(event)">
           <h3 class="text-lg font-black text-slate-900">오늘의 성찰 쓰기</h3>
@@ -722,9 +734,14 @@
     <!-- ==================== 8. 상담 센터 ==================== -->
     <section id="counseling" class="bg-white border-y border-slate-200">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div class="eyebrow text-amber-700">Section 08 · Counseling Center</div>
-        <h2 class="mt-2 text-3xl font-black tracking-tight text-slate-900">학생·학부모 진로·창업 상담 센터 &amp; AI 사전 분석 스튜디오</h2>
-        <p class="mt-2 text-slate-600">신청서는 이 기기와 선생님의 구글 스프레드시트에만 저장되며, 신청 목록과 분석 보드는 교사 PIN 인증 후에만 열립니다. 사전 분석은 입력한 척도에 따른 규칙 기반 자동 분석이며, 외부 AI 서버로 전송되지 않습니다.</p>
+        <div class="flex items-center justify-between gap-4">
+          <div>
+            <div class="eyebrow text-amber-700">Section 08 · Counseling Center</div>
+            <h2 class="mt-2 text-3xl font-black tracking-tight text-slate-900">학생·학부모 진로·창업 상담 센터 &amp; AI 사전 분석 스튜디오</h2>
+            <p class="mt-2 text-slate-600">신청서는 이 기기와 선생님의 구글 스프레드시트에만 저장되며, 신청 목록과 분석 보드는 교사 PIN 인증 후에만 열립니다. 사전 분석은 입력한 척도에 따른 규칙 기반 자동 분석이며, 외부 AI 서버로 전송되지 않습니다.</p>
+          </div>
+          <img src="brand/mascot_counsel.png" alt="DR K 진로 상담 마스코트" loading="lazy" class="hidden sm:block w-20 h-20 object-contain flex-none drop-shadow-sm" onerror="this.style.display='none'" />
+        </div>
         <div class="mt-8 flex flex-wrap items-center gap-2">
           <div class="inline-flex p-1 rounded-2xl bg-slate-100 border border-slate-200" role="tablist" aria-label="상담 센터 보기">
             <button type="button" id="cnsTab-form" onclick="setCnsTab('form')" class="tabbtn px-4 py-2.5 rounded-xl text-sm font-bold" data-on="bg-[#0F172A] text-white" data-off="text-slate-800 hover:bg-white">📝 상담 신청서 작성 (학생·학부모용)</button>
